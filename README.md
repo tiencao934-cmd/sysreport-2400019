@@ -1,5 +1,5 @@
 # sysreport
-Cong cu dong lenh thu thap thong tin he thong Linux.
+Cong cu bao cao B tren feature thu thap thong tin he thong Linux.
 
 ## Cai dat & Su dung
 chmod +x sysreport.sh
