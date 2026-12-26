@@ -47,3 +47,6 @@ fi
 
 ip -br addr >> "$OUTPUT_FILE"
 ss -tuln >> "$OUTPUT_FILE"
+
+ip -br addr >> "$OUTPUT_FILE"
+ss -tuln >> "$OUTPUT_FILE"
