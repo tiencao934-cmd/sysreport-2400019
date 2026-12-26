@@ -44,3 +44,6 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "O dia on dinh (${DISK_USAGE}%)"
 fi
+
+ip -br addr >> "$OUTPUT_FILE"
+ss -tuln >> "$OUTPUT_FILE"
